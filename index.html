@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="IRP LMS - Learn, build and get placed.">
+  <title>IRP LMS | Learn, Build, Get Placed</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="IRP LMS home">
+        <img src="https://res.cloudinary.com/dwh7w9kz1/image/upload/v1793204894/irp_lms_navbar_icon_rc0f9k.png"
+             alt="IRP LMS logo">
+        <span>IRP LMS</span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a class="active" href="#home">Home</a></li>
+        <li><a href="./courses.html">Courses</a></li>
+        <li><a href="./contact.html">Contact Us</a></li>
+      </ul>
+
+      <a class="sign-in" href="#contact">Sign In</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-content">
+        <div class="hero-copy">
+          <p class="eyebrow">LEARN <span>•</span> BUILD <span>•</span> GET PLACED</p>
+          <h1>Welcome to <span>IRP LMS</span> Platform</h1>
+          <p class="hero-description">
+            Turn your ambition into achievement. Learn in-demand skills, practice
+            with purpose, build real-world projects and prepare for your dream career.
+          </p>
+          <a class="primary-button" href="#journey">Explore Courses <span aria-hidden="true">→</span></a>
+        </div>
+
+        <div class="hero-image">
+          <img src="https://res.cloudinary.com/dwh7w9kz1/image/upload/v1793204857/Climbing_Towards_Success_dcuk4i.png"
+               alt="Illustration representing a learner climbing towards success">
+        </div>
+      </div>
+    </section>
+
+    <section class="journey section-padding" id="journey">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-eyebrow">YOUR PATH TO SUCCESS</p>
+          <h2>Your Learning Journey</h2>
+          <p>Follow these steps to build your skills and get ready for placement.</p>
+        </div>
+
+        <div class="journey-grid">
+          <article class="step-card">
+            <span class="step-number">1</span>
+            <h3>Learn</h3>
+            <p>Take structured courses and build concepts.</p>
+          </article>
+
+          <article class="step-card">
+            <span class="step-number">2</span>
+            <h3>Practice</h3>
+            <p>Solve problems and improve your skills.</p>
+          </article>
+
+          <article class="step-card">
+            <span class="step-number">3</span>
+            <h3>Build Projects</h3>
+            <p>Work on real-world projects for your portfolio.</p>
+          </article>
+
+          <article class="step-card">
+            <span class="step-number">4</span>
+            <h3>Prepare</h3>
+            <p>Get interview ready with mock sessions and guidance.</p>
+          </article>
+
+          <article class="step-card">
+            <span class="step-number">5</span>
+            <h3>Get Placed</h3>
+            <p>Apply to drives and achieve your career goals.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="container footer-content">
+      <p>© <span id="year"></span> IRP LMS. All rights reserved.</p>
+      <a href="#home">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
